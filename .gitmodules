@@ -1,3 +1,6 @@
 [submodule "SDL-3.x"]
 	path = SDL-3.x
 	url = https://github.com/emileb/SDL.git
+[submodule "SDL3_mixer"]
+	path = SDL3_mixer
+	url = https://github.com/libsdl-org/SDL_mixer.git

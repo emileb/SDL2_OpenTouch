@@ -15,7 +15,8 @@ Built with **Android NDK** using `Android.mk` files (not CMake for the Android b
 - `libSDL2_image.a` — from `SDL2_image/` (BMP, PNG, JPEG, GIF, WebP, etc.)
 - `libSDL2_net.a` — from `SDL2_net/`
 - `libfluidsynth-SDL-static.a` — from `fluidsynth-lite/` (MIDI SoundFont synthesis)
-- `libSDL3.so` — from `SDL-3.x/` (next-gen, alternative)
+- `libSDL3.so` — from `SDL-3.x/` (next-gen, alternative; only when the app sets `SDL3_ENABLED=1`)
+- `libSDL3_mixer.so` — from `SDL3_mixer/` (submodule, upstream SDL_mixer 3.x; only with `SDL3_MIXER_ENABLED=1` as well). Built-in decoders only (WAV, FLAC, OGG, MP3), so its `external/` submodules need not be initialised.
 
 Build is triggered as part of the parent OpenTouch project's Gradle/NDK build pipeline. To build from the OpenTouch project root:
 
